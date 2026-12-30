@@ -1,0 +1,11 @@
+{
+  "customers": 103102,
+  "orders": 1607049,
+  "order_lines": 16193816,
+  "products": 49146,
+  "avg_basket": 10.07674065943229,
+  "reorder_rate": 0.5895096622068572,
+  "median_days_between_orders": 7.0,
+  "orders_per_customer": 15.58698182382495,
+  "sample_frac": 0.5
+}

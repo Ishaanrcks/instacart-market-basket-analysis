@@ -1,0 +1,3 @@
+# Dashboard theme (app/streamlit_app.py). Light or dark follows the viewer's system setting.
+[theme]
+primaryColor = "#2a78d6"

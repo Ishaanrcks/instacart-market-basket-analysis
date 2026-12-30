@@ -1,0 +1,7 @@
+# Only what the dashboard needs (used by Streamlit Community Cloud).
+# The full analysis needs the requirements.txt in the project root.
+streamlit>=1.50
+altair>=5.5
+pandas>=2.2
+numpy>=2.0
+pyarrow>=15
